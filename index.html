@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Omkar Kore | Android Systems &amp; Full-Stack Developer</title>
-  <meta name="description" content="Portfolio of Omkar Kore — B.Tech Computer Engineering student building driverless Android Bluetooth HID controllers, full-stack gaming platforms, and interactive web applications.">
+  <title>Omkar Kore — Android &amp; Web Projects</title>
+  <meta name="description" content="Omkar Kore, second-year B.Tech Computer Engineering student at K.C. College of Engineering, Thane. Building Android Bluetooth HID controllers and full-stack web apps.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -17,502 +17,400 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Omkar Kore home">
-        <span class="brand-mark" aria-hidden="true">OK</span>
-        <span class="brand-text">Omkar Kore</span>
-      </a>
+      <a href="#top" class="site-name">Omkar Kore</a>
 
       <nav aria-label="Primary" class="primary-nav">
         <ul class="nav-list">
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#architecture">Systems</a></li>
-          <li><a href="#skills">Stack</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="#info">Info</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
-      <div class="header-actions">
-        <button
-          type="button"
-          id="theme-toggle"
-          class="btn-ghost theme-btn"
-          aria-label="Switch color theme"
-        >
-          <span id="theme-label">Theme: Auto</span>
-        </button>
-      </div>
+      <button type="button" id="theme-toggle" class="theme-switch" aria-label="Change color theme">
+        <span id="theme-label">Theme: Auto</span>
+      </button>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <!-- Hero -->
     <section id="top" class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow">
-          K.C. College of Engineering, Thane &middot; 2nd Year B.Tech Computer Engineering &middot; Mumbai
+      <div class="hero-main">
+        <p class="hero-place">Mumbai Suburban, Maharashtra</p>
+        <h1>I build Bluetooth HID controllers on Android and full-stack web apps.</h1>
+        <p class="hero-bio">
+          I'm Omkar Kore, a second-year B.Tech Computer Engineering student at K.C. College of Engineering, Thane. Most of what I build starts from something I want on my own desk, like turning an Android phone into a direct Bluetooth keyboard, trackpad, and gamepad with no helper program running on the PC.
         </p>
-        <h1>Building low-latency Android HID controllers, browser gaming platforms &amp; full-stack web apps.</h1>
-        <p class="lead">
-          I build end-to-end software with clean architecture and rapid engineering iteration&mdash;spanning raw Bluetooth HID protocols on Android, Java/MySQL backend platforms, and modern TypeScript interfaces.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn-primary">Explore Projects</a>
-          <a href="https://github.com/omkar4268" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-            GitHub &middot; omkar4268
-          </a>
-          <a href="mailto:omkarkore110@gmail.com" class="btn-secondary">Email Me</a>
+        <div class="hero-links">
+          <a href="#work" class="btn btn-solid">See projects</a>
+          <a href="https://github.com/omkar4268" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub (omkar4268)</a>
+          <a href="mailto:omkarkore110@gmail.com" class="btn btn-text">omkarkore110@gmail.com</a>
         </div>
       </div>
 
-      <aside class="hero-panel" aria-label="Quick technical profile">
-        <div class="panel-header">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Profile Snapshot</span>
+      <dl class="hero-facts">
+        <div class="fact-row">
+          <dt>College</dt>
+          <dd>K.C. College of Engineering, Thane</dd>
         </div>
-        <dl class="snapshot-list">
-          <div class="snapshot-row">
-            <dt>Focus</dt>
-            <dd>Android HID Systems, Full-Stack Web, Gaming Platforms</dd>
-          </div>
-          <div class="snapshot-row">
-            <dt>Location</dt>
-            <dd>Mumbai Suburban, Maharashtra</dd>
-          </div>
-          <div class="snapshot-row">
-            <dt>Shipped Work</dt>
-            <dd>2 Native Android Apps &middot; 3 Live Web Platforms</dd>
-          </div>
-          <div class="snapshot-row">
-            <dt>Open To</dt>
-            <dd>Tech Teams &amp; Software Engineering Internships</dd>
-          </div>
-        </dl>
-      </aside>
+        <div class="fact-row">
+          <dt>Degree</dt>
+          <dd>B.Tech Computer Engineering, 2nd Year</dd>
+        </div>
+        <div class="fact-row">
+          <dt>Core stack</dt>
+          <dd>Kotlin, Jetpack Compose, Java, JavaScript, TypeScript, MySQL</dd>
+        </div>
+        <div class="fact-row">
+          <dt>Open to</dt>
+          <dd>Tech teams and software engineering internships in Mumbai, Thane, Navi Mumbai, or remote</dd>
+        </div>
+      </dl>
     </section>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="section container">
-      <div class="section-head">
-        <h2>Featured Work</h2>
-        <p class="section-sub">
-          Production web apps with live deployments alongside native Android hardware-emulation systems.
+    <section id="work" class="section container">
+      <div class="section-header">
+        <h2>Selected projects</h2>
+        <p class="section-lead">Things I have built and shipped, from Android Bluetooth HID emulation to deployed web apps.</p>
+      </div>
+
+      <!-- Flagship Android Suite -->
+      <article class="feature-project">
+        <div class="feature-header">
+          <div>
+            <p class="project-kind">Android, Bluetooth HID (working private builds)</p>
+            <h3>piyom and piyom-console</h3>
+          </div>
+          <div class="project-actions">
+            <button type="button" id="open-arch-modal" class="btn btn-outline">Read technical notes</button>
+            <a href="mailto:omkarkore110@gmail.com?subject=Live%20Demo%20-%20piyom" class="btn btn-solid">Ask for a live demo</a>
+          </div>
+        </div>
+
+        <p class="feature-copy">
+          Two native Android apps I built for daily use. <strong>piyom</strong> turns a phone into a wireless keyboard, trackpad, and customizable touch pad. <strong>piyom-console</strong> works as a 16-bit dual-stick gamepad that Windows maps as an Xbox controller through x360ce or ViGEm. Both talk straight over Android's <code>Bluetooth<wbr>Hid<wbr>Device</code> API, so any PC, laptop, or Smart TV sees real hardware with nothing to install on the host. Both builds are active and private, and I can demo them live on a call.
         </p>
-      </div>
 
-      <div class="projects-grid">
-        <!-- 1. piyom & piyom-console (Flagship Android Systems + Screenshot Slots) -->
-        <article class="project-card project-featured">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="badge badge-private">Working Build &middot; Private Project</span>
-              <span class="mono-tag">Android &middot; Bluetooth HID</span>
-            </div>
-            <h3>piyom &amp; piyom-console &mdash; Driverless Controller Suite</h3>
-            <p class="project-desc">
-              Two actively working native Android applications (kept as private projects, with live demos available anytime) that turn a smartphone into a zero-server wireless keyboard, trackpad, and WASD pad (<strong>piyom</strong>) plus a 16-bit dual-stick XInput-compatible gamepad (<strong>piyom-console</strong>) over Android&rsquo;s <code>BluetoothHidDevice</code> API&mdash;working across Windows, Linux, macOS, and Smart TVs with zero PC companion software.
-            </p>
-          </div>
-
-          <!-- Dedicated Screenshot Gallery (shows live screenshots when dropped in assets/, or crisp previews meanwhile) -->
-          <div class="media-strip" aria-label="piyom and piyom-console interface previews">
-            <figure class="shot-slot">
-              <img
-                class="shot-img"
-                data-slot="piyom-start"
-                src="assets/piyom-start.png"
-                alt="piyom Android app start screen showing connection schematic and quick launch controls"
-                width="360"
-                height="210"
-                loading="lazy"
-              >
-              <div class="shot-fallback" aria-hidden="true">
-                <svg viewBox="0 0 240 130" class="schematic-svg">
-                  <rect x="8" y="8" width="224" height="114" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.25" />
-                  <circle cx="54" cy="65" r="24" fill="none" stroke="#06d6a0" stroke-width="2" />
-                  <circle cx="54" cy="65" r="9" fill="#06d6a0" fill-opacity="0.7" />
-                  <rect x="116" y="34" width="26" height="22" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.45" />
-                  <rect x="148" y="34" width="26" height="22" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.45" />
-                  <rect x="180" y="34" width="26" height="22" rx="4" fill="none" stroke="#06d6a0" />
-                  <rect x="116" y="72" width="90" height="22" rx="6" fill="#06d6a0" fill-opacity="0.22" stroke="#06d6a0" />
-                </svg>
-                <span class="slot-caption">piyom v0.1.9 &middot; Screenshot Slot</span>
-              </div>
-              <figcaption>piyom &mdash; HID Keyboard, Trackpad &amp; Gaming Pad</figcaption>
-            </figure>
-
-            <figure class="shot-slot">
-              <img
-                class="shot-img"
-                data-slot="piyom-console"
-                src="assets/piyom-console.png"
-                alt="piyom-console Android dual-stick gamepad surface in sideways landscape mode"
-                width="360"
-                height="210"
-                loading="lazy"
-              >
-              <div class="shot-fallback" aria-hidden="true">
-                <svg viewBox="0 0 240 130" class="schematic-svg">
-                  <rect x="8" y="8" width="224" height="114" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.25" />
-                  <circle cx="56" cy="78" r="22" fill="none" stroke="#06d6a0" stroke-width="1.8" />
-                  <circle cx="140" cy="82" r="18" fill="none" stroke="currentColor" stroke-opacity="0.45" />
-                  <circle cx="192" cy="50" r="9" fill="none" stroke="#f59e0b" stroke-width="1.5" />
-                  <circle cx="174" cy="68" r="9" fill="none" stroke="#38bdf8" stroke-width="1.5" />
-                  <circle cx="210" cy="68" r="9" fill="none" stroke="#ef4444" stroke-width="1.5" />
-                  <circle cx="192" cy="86" r="9" fill="#06d6a0" fill-opacity="0.3" stroke="#06d6a0" stroke-width="1.5" />
-                </svg>
-                <span class="slot-caption">piyom-console v0.2.2 &middot; Screenshot Slot</span>
-              </div>
-              <figcaption>piyom-console &mdash; 16-bit Analog Gamepad (0&deg;/90&deg;)</figcaption>
-            </figure>
-
-            <figure class="shot-slot">
-              <img
-                class="shot-img"
-                data-slot="piyom-editor"
-                src="assets/piyom-editor.png"
-                alt="WYSIWYG layout editor showing 8-handle X/Y resize frame and overlap combo controls"
-                width="360"
-                height="210"
-                loading="lazy"
-              >
-              <div class="shot-fallback" aria-hidden="true">
-                <svg viewBox="0 0 240 130" class="schematic-svg">
-                  <rect x="8" y="8" width="224" height="114" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.25" />
-                  <rect x="52" y="34" width="76" height="58" rx="6" fill="none" stroke="#06d6a0" stroke-dasharray="4 3" />
-                  <circle cx="52" cy="34" r="3.5" fill="#06d6a0" />
-                  <circle cx="128" cy="34" r="3.5" fill="#06d6a0" />
-                  <circle cx="52" cy="92" r="3.5" fill="#06d6a0" />
-                  <circle cx="128" cy="92" r="3.5" fill="#06d6a0" />
-                  <ellipse cx="90" cy="63" rx="32" ry="22" fill="#06d6a0" fill-opacity="0.22" stroke="#06d6a0" />
-                  <polygon points="172,34 202,64 172,94 142,64" fill="none" stroke="#38bdf8" stroke-width="1.5" />
-                </svg>
-                <span class="slot-caption">8-Handle X/Y Editor &middot; Screenshot Slot</span>
-              </div>
-              <figcaption>WYSIWYG Editor &mdash; X/Y Stretch, Shapes &amp; Slide Mode</figcaption>
-            </figure>
-          </div>
-
-          <ul class="tech-list">
-            <li>Kotlin</li>
-            <li>Jetpack Compose</li>
-            <li>BluetoothHidDevice</li>
-            <li>Raw MotionEvent</li>
-            <li>GitHub Actions CI</li>
-          </ul>
-
-          <div class="card-actions">
-            <button type="button" id="open-arch-modal" class="btn-primary">
-              Inspect Architecture
-            </button>
-            <a href="mailto:omkarkore110@gmail.com?subject=Live%20Demo%20Request%20-%20piyom" class="btn-secondary">
-              Request Live Demo
-            </a>
-          </div>
-        </article>
-
-        <!-- 2. Game Hub -->
-        <article class="project-card">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="badge badge-live">Live on Render</span>
-              <span class="mono-tag">Full-Stack Java</span>
-            </div>
-            <h3>Game Hub (Game_Hub_Deploy)</h3>
-            <p class="project-desc">
-              A full-stack browser gaming arcade with user registration &amp; authentication, persistent MySQL leaderboards, and 8 playable mini-games including <em>Chess</em>, <em>Snake</em>, <em>Maze</em>, <em>Bomb Defuse</em>, <em>Reactor Meltdown</em>, <em>Glitch Protocol</em>, <em>Node Breaker</em>, and <em>Ransom</em>.
-            </p>
-          </div>
-
-          <figure class="shot-slot shot-slot-compact">
+        <div class="device-gallery">
+          <figure class="device-frame">
             <img
               class="shot-img"
-              data-slot="game-hub"
-              src="assets/game-hub.png"
-              alt="Game Hub web application portal screenshot"
-              width="480"
-              height="180"
+              src="assets/piyom-start.png"
+              alt="piyom launcher screen and paired Bluetooth host selector"
+              width="400"
+              height="250"
               loading="lazy"
             >
-            <div class="shot-fallback" aria-hidden="true">
-              <svg viewBox="0 0 280 96" class="schematic-svg">
-                <rect x="8" y="8" width="264" height="80" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.24" />
-                <rect x="20" y="20" width="72" height="56" rx="6" fill="#06d6a0" fill-opacity="0.16" stroke="#06d6a0" />
-                <rect x="104" y="20" width="72" height="56" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.35" />
-                <rect x="188" y="20" width="72" height="56" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.35" />
-              </svg>
-              <span class="slot-caption">Game Hub Arcade &middot; Screenshot Slot</span>
+            <div class="frame-empty" aria-hidden="true">
+              <div class="mock-screen mock-start">
+                <div class="mock-top"><span>piyom</span><span>0.1.9</span></div>
+                <div class="mock-box"></div>
+                <div class="mock-pill"></div>
+              </div>
+              <span class="frame-note">Preview reserved for assets/<wbr>piyom-start.png</span>
             </div>
+            <figcaption>piyom launcher and host connection flow</figcaption>
           </figure>
 
-          <ul class="tech-list">
-            <li>Java / JSP</li>
-            <li>MySQL</li>
-            <li>Three.js</li>
-            <li>JavaScript</li>
-            <li>Docker</li>
-          </ul>
-
-          <div class="card-actions">
-            <a href="https://game-hub-deploy.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
-              Visit Live Site
-            </a>
-            <a href="https://github.com/omkar4268/Game_Hub_Deploy" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-              GitHub Repo
-            </a>
-          </div>
-        </article>
-
-        <!-- 3. 21: OVERRIDE -->
-        <article class="project-card">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="badge badge-live">Live on Vercel</span>
-              <span class="mono-tag">Browser Game</span>
-            </div>
-            <h3>21: OVERRIDE (twenty-one-gambit)</h3>
-            <p class="project-desc">
-              A tactical Blackjack web game engineered cleanly in vanilla HTML, CSS, and JavaScript with responsive state handling, turn rules, and fast deployment on Vercel.
-            </p>
-          </div>
-
-          <figure class="shot-slot shot-slot-compact">
+          <figure class="device-frame">
             <img
               class="shot-img"
-              data-slot="twenty-one"
-              src="assets/twenty-one.png"
-              alt="21 OVERRIDE tactical Blackjack game interface"
-              width="480"
-              height="180"
+              src="assets/piyom-console.png"
+              alt="piyom-console dual-stick gamepad layout in landscape"
+              width="400"
+              height="250"
               loading="lazy"
             >
-            <div class="shot-fallback" aria-hidden="true">
-              <svg viewBox="0 0 280 96" class="schematic-svg">
-                <rect x="8" y="8" width="264" height="80" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.24" />
-                <rect x="84" y="20" width="46" height="58" rx="6" fill="none" stroke="#06d6a0" stroke-width="1.6" />
-                <rect x="144" y="20" width="46" height="58" rx="6" fill="#06d6a0" fill-opacity="0.16" stroke="#06d6a0" stroke-width="1.6" />
-              </svg>
-              <span class="slot-caption">21: OVERRIDE &middot; Screenshot Slot</span>
+            <div class="frame-empty" aria-hidden="true">
+              <div class="mock-screen mock-pad">
+                <span class="mock-stick"></span>
+                <span class="mock-dpad"></span>
+                <span class="mock-abxy"></span>
+              </div>
+              <span class="frame-note">Preview reserved for assets/<wbr>piyom-console.png</span>
             </div>
+            <figcaption>piyom-console dual-stick gamepad layout</figcaption>
           </figure>
 
-          <ul class="tech-list">
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-            <li>Vercel</li>
-          </ul>
+          <figure class="device-frame">
+            <img
+              class="shot-img"
+              src="assets/piyom-editor.png"
+              alt="Touch layout editor showing 8-handle X/Y resize box and button shapes"
+              width="400"
+              height="250"
+              loading="lazy"
+            >
+            <div class="frame-empty" aria-hidden="true">
+              <div class="mock-screen mock-edit">
+                <span class="mock-resize"></span>
+                <span class="mock-diamond"></span>
+              </div>
+              <span class="frame-note">Preview reserved for assets/<wbr>piyom-editor.png</span>
+            </div>
+            <figcaption>8-handle X/Y resizer, Slide mode, and overlap combos</figcaption>
+          </figure>
+        </div>
 
-          <div class="card-actions">
-            <a href="https://twenty-one-gambit.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
-              Play Live
-            </a>
-            <a href="https://github.com/omkar4268/twenty-one-gambit" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-              GitHub Repo
-            </a>
+        <p class="tech-line">
+          Built with Kotlin, Jetpack Compose, Android <code>Bluetooth<wbr>Hid<wbr>Device</code>, raw <code>MotionEvent</code> touch handling, JUnit, and GitHub Actions CI builds.
+        </p>
+      </article>
+
+      <!-- Web Projects List -->
+      <div class="project-list">
+        <article class="project-row">
+          <div class="row-media">
+            <figure class="device-frame device-frame-compact">
+              <img
+                class="shot-img"
+                src="assets/game-hub.png"
+                alt="Game Hub web arcade homepage"
+                width="480"
+                height="280"
+                loading="lazy"
+              >
+              <div class="frame-empty" aria-hidden="true">
+                <div class="mock-web">
+                  <span>game-hub-deploy.<wbr>onrender.com</span>
+                </div>
+                <span class="frame-note">Reserved for assets/<wbr>game-hub.png</span>
+              </div>
+              <figcaption>Game Hub arcade lobby</figcaption>
+            </figure>
+          </div>
+
+          <div class="row-body">
+            <p class="project-kind">Full-stack Java, deployed on Render</p>
+            <h3>Game Hub</h3>
+            <p>
+              A multi-game web arcade built for my full-stack Java coursework. Includes signup and login sessions, MySQL scoreboards, Docker packaging, and eight playable browser games: Chess, Snake, Maze, Bomb Defuse, Reactor Meltdown, Glitch Protocol, Node Breaker, and Ransom.
+            </p>
+            <p class="tech-line">Java, JSP, MySQL, JavaScript, Three.js, Docker</p>
+            <div class="row-links">
+              <a href="https://game-hub-deploy.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-solid">Open live site <span class="visually-hidden">for Game Hub</span></a>
+              <a href="https://github.com/omkar4268/Game_Hub_Deploy" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Source on GitHub <span class="visually-hidden">for Game Hub</span></a>
+            </div>
           </div>
         </article>
 
-        <!-- 4. VoltSense AI -->
-        <article class="project-card project-wide">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="badge badge-live">Live on Render</span>
-              <span class="mono-tag">React &middot; TypeScript &middot; SCADA UI</span>
-            </div>
-            <h3>VoltSense AI &mdash; Predictive Microgrid &amp; BESS Simulator</h3>
-            <p class="project-desc">
-              Interactive SCADA digital twin and hackathon prototype visualizing Solar PV, battery storage (BESS), EV demand surges, 24-hour forecast trajectories, rainflow cycle-wear modeling, and live CSV/JSON ESG telemetry exports.
-            </p>
+        <article class="project-row">
+          <div class="row-media">
+            <figure class="device-frame device-frame-compact">
+              <img
+                class="shot-img"
+                src="assets/twenty-one.png"
+                alt="21: OVERRIDE Blackjack web game board"
+                width="480"
+                height="280"
+                loading="lazy"
+              >
+              <div class="frame-empty" aria-hidden="true">
+                <div class="mock-web">
+                  <span>twenty-one-gambit.<wbr>vercel.app</span>
+                </div>
+                <span class="frame-note">Reserved for assets/<wbr>twenty-one.png</span>
+              </div>
+              <figcaption>21: OVERRIDE game table</figcaption>
+            </figure>
           </div>
 
-          <ul class="tech-list">
-            <li>React 19</li>
-            <li>TypeScript</li>
-            <li>Vite</li>
-            <li>Tailwind CSS</li>
-            <li>Recharts</li>
-            <li>Framer Motion</li>
-          </ul>
+          <div class="row-body">
+            <p class="project-kind">Browser game, deployed on Vercel</p>
+            <h3>21: OVERRIDE</h3>
+            <p>
+              A Blackjack web game written directly in HTML, CSS, and vanilla JavaScript. Runs round state, dealer hit/stand rules, and deck turns in the browser with no external frameworks.
+            </p>
+            <p class="tech-line">HTML5, CSS3, JavaScript, Vercel</p>
+            <div class="row-links">
+              <a href="https://twenty-one-gambit.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-solid">Play on Vercel <span class="visually-hidden">(21: OVERRIDE)</span></a>
+              <a href="https://github.com/omkar4268/twenty-one-gambit" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Source on GitHub <span class="visually-hidden">for 21: OVERRIDE</span></a>
+            </div>
+          </div>
+        </article>
 
-          <div class="card-actions">
-            <a href="https://voltsense-ai.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
-              Visit Live Site
-            </a>
-            <a href="https://github.com/omkar4268/Voltsense-Ai" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-              GitHub Repo
-            </a>
+        <article class="project-row project-row-text">
+          <div class="row-body">
+            <p class="project-kind">Hackathon web app, deployed on Render</p>
+            <h3>VoltSense AI</h3>
+            <p>
+              A microgrid and battery optimization simulator built for a hackathon. Charts solar generation, EV load surges, 24-hour forecasts, battery cycle degradation curves, and live CSV or JSON ESG exports.
+            </p>
+            <p class="tech-line">React 19, TypeScript, Vite, Tailwind CSS, Recharts, Framer Motion</p>
+            <div class="row-links">
+              <a href="https://voltsense-ai.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-solid">Open live site <span class="visually-hidden">for VoltSense AI</span></a>
+              <a href="https://github.com/omkar4268/Voltsense-Ai" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Source on GitHub <span class="visually-hidden">for VoltSense AI</span></a>
+            </div>
           </div>
         </article>
       </div>
 
-      <!-- Compact Supporting Repositories -->
-      <div class="more-work">
-        <h3>Additional Public Repositories</h3>
-        <ul class="repo-strip">
+      <!-- Other Repos Table/List -->
+      <div class="other-repos">
+        <h3>Other public repositories</h3>
+        <ul class="repo-table">
           <li>
             <a href="https://github.com/omkar4268/e_commerce_backend" target="_blank" rel="noopener noreferrer">
-              <strong>e_commerce_backend</strong>
-              <span>Backend services &amp; API practice</span>
+              <span class="repo-name">e_<wbr>commerce_<wbr>backend</span>
+              <span class="repo-note">Backend service and API coursework</span>
             </a>
           </li>
           <li>
             <a href="https://github.com/omkar4268/sarvesh_node_employee_management" target="_blank" rel="noopener noreferrer">
-              <strong>sarvesh_node_employee_management</strong>
-              <span>Node.js CRUD &amp; management workflow</span>
+              <span class="repo-name">sarvesh_<wbr>node_<wbr>employee_<wbr>management</span>
+              <span class="repo-note">Node.js employee CRUD practice</span>
             </a>
           </li>
           <li>
             <a href="https://github.com/omkar4268/DB_Practice" target="_blank" rel="noopener noreferrer">
-              <strong>DB_Practice</strong>
-              <span>Relational SQL schema &amp; query exercises</span>
+              <span class="repo-name">DB_<wbr>Practice</span>
+              <span class="repo-note">SQL schema and relational query exercises</span>
             </a>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Engineering Deep Dive -->
-    <section id="architecture" class="section container">
-      <div class="section-head">
-        <h2>Systems &amp; Engineering Highlights</h2>
-        <p class="section-sub">
-          Practical engineering problems solved across Android HID hardware protocols and full-stack web apps.
-        </p>
+    <!-- Engineering Notes (Accordion) -->
+    <section id="notes" class="section container">
+      <div class="section-header">
+        <h2>Engineering notes</h2>
+        <p class="section-lead">Three real problems I ran into while building the Android controllers and how I fixed them.</p>
       </div>
 
-      <div class="highlights-grid">
-        <article class="highlight-card">
-          <h3>Zero-Server Bluetooth HID</h3>
-          <p>
-            Advertises composite USB HID 1.11 keyboard/mouse descriptors (6-key rollover + relative pointer) and 16-bit gamepad descriptors directly from Android&rsquo;s <code>BluetoothHidDevice</code> API.
-          </p>
-        </article>
-        <article class="highlight-card">
-          <h3>Raw MotionEvent Dispatch</h3>
-          <p>
-            Hooks <code>MainActivity.<wbr>dispatchTouchEvent</code> to register touch-downs immediately with latest-state report coalescing, geometric hitboxes, intersection combos, and Anchor-Hold + Slide-Flicker gestures.
-          </p>
-        </article>
-        <article class="highlight-card">
-          <h3>Sideways Anti-Cancel Engine</h3>
-          <p>
-            Locks the Android Activity safely in Portrait while rotating the Compose layer 90&deg;/&minus;90&deg; with inverse coordinate mapping so OEM multi-finger gestures never cancel held inputs.
-          </p>
-        </article>
-        <article class="highlight-card">
-          <h3>Containerized Full-Stack Delivery</h3>
-          <p>
-            Ships interactive web apps from JSP + MySQL + Docker containers on Render to static React/TypeScript SPAs on Vercel and automated Gradle APK builds via GitHub Actions.
-          </p>
-        </article>
+      <div class="accordion-list">
+        <details name="eng-notes" open>
+          <summary>Bypassing Compose touch delay and OEM landscape cancellations in piyom</summary>
+          <div class="details-body">
+            <p>
+              Standard Compose clickables wait for animation and touch-slop thresholds, and several Android phones trigger three-finger or edge gestures in landscape that emit <code>ACTION_<wbr>CANCEL</code> and drop held buttons. I intercepted raw pointers directly in <code>MainActivity.<wbr>dispatch<wbr>TouchEvent</code> and built a <code>Virtual<wbr>Landscape<wbr>Container</code> that keeps the OS window in Portrait while rotating only the Compose canvas 90&deg;/&minus;90&deg; with inverse coordinate mapping.
+            </p>
+          </div>
+        </details>
+
+        <details name="eng-notes">
+          <summary>Keeping Bluetooth HID responsive during fast thumb movement</summary>
+          <div class="details-body">
+            <p>
+              Instead of queuing every touch delta in a FIFO buffer (which builds up lag if a Bluetooth packet stalls), both HID engines hold a single pending report slot and overwrite stale frames with the latest state before flushing on a background executor. <strong>piyom</strong> packs 6-key rollover reports, while <strong>piyom-console</strong> sends 16-bit signed axes with 5ms QoS hints.
+            </p>
+          </div>
+        </details>
+
+        <details name="eng-notes">
+          <summary>One-thumb Slide mode, intersection combos, and 8-handle X/Y resizing</summary>
+          <div class="details-body">
+            <p>
+              Playing action games on a touchscreen leaves you short on thumbs. Any button set to <strong>Slide</strong> stays pressed while your finger glides onto another non-Hold button for a 55ms tap. Overlapping buttons can either trigger both on the seam or bind into a single-tap combo, and each control stretches independently along X and Y with oval, pill, diamond, or rounded-box hitboxes.
+            </p>
+          </div>
+        </details>
       </div>
     </section>
 
-    <!-- Technical Stack -->
-    <section id="skills" class="section container">
-      <div class="section-head">
-        <h2>Technical Stack</h2>
-      </div>
-      <div class="stack-grid">
-        <div class="stack-group">
-          <h3>Mobile &amp; Systems</h3>
-          <ul>
-            <li>Kotlin &amp; Jetpack Compose</li>
-            <li>Android BluetoothHidDevice</li>
-            <li>Custom Canvas &amp; MotionEvent</li>
-            <li>JUnit Unit Testing</li>
-          </ul>
+    <!-- Stack & Education -->
+    <section id="info" class="section container">
+      <div class="info-columns">
+        <div>
+          <h2>Skills and tools</h2>
+          <dl class="plain-dl">
+            <div class="dl-item">
+              <dt>Mobile</dt>
+              <dd>Kotlin, Jetpack Compose, Android <code>Bluetooth<wbr>Hid<wbr>Device</code>, JUnit</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Frontend</dt>
+              <dd>HTML5, CSS3, JavaScript, TypeScript, React, Vite, Three.js</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Backend &amp; Data</dt>
+              <dd>Java, JSP Servlets, Node.js, MySQL</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Workflow</dt>
+              <dd>Git, GitHub Actions CI, Docker, Vercel, Render</dd>
+            </div>
+          </dl>
         </div>
-        <div class="stack-group">
-          <h3>Frontend &amp; Web</h3>
-          <ul>
-            <li>HTML5 &amp; Modern CSS3</li>
-            <li>JavaScript &amp; TypeScript</li>
-            <li>React 19 &amp; Vite</li>
-            <li>Three.js &amp; Tailwind CSS</li>
-          </ul>
-        </div>
-        <div class="stack-group">
-          <h3>Backend &amp; Databases</h3>
-          <ul>
-            <li>Java &amp; JSP Servlets</li>
-            <li>Node.js</li>
-            <li>MySQL &amp; Schema Design</li>
-            <li>RESTful Endpoints</li>
-          </ul>
-        </div>
-        <div class="stack-group">
-          <h3>DevOps &amp; Tooling</h3>
-          <ul>
-            <li>Git &amp; GitHub Actions CI/CD</li>
-            <li>Docker Containers</li>
-            <li>Vercel &amp; Render Hosting</li>
-            <li>AI-Assisted Rapid Workflows</li>
-          </ul>
+
+        <div>
+          <h2>Education</h2>
+          <dl class="plain-dl">
+            <div class="dl-item">
+              <dt>Program</dt>
+              <dd>B.Tech in Computer Engineering (2nd Year)</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Institute</dt>
+              <dd>K.C. College of Engineering, Thane</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Location</dt>
+              <dd>Mumbai Suburban, Maharashtra</dd>
+            </div>
+            <div class="dl-item">
+              <dt>Open to</dt>
+              <dd>Tech teams and software engineering internships (Mumbai, Thane, Navi Mumbai, or remote)</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="section container">
-      <div class="contact-box">
+      <div class="contact-strip">
         <div>
-          <h2>Let&rsquo;s Build Together</h2>
-          <p class="section-sub">
-            Open to tech teams and software engineering internships in Mumbai / Thane / Navi Mumbai (or remote).
+          <h2>Contact</h2>
+          <p class="section-lead">
+            Email or reach out on GitHub for tech teams, internships, or a live walkthrough of the Android controller builds.
           </p>
         </div>
-        <div class="contact-actions">
-          <a href="mailto:omkarkore110@gmail.com" class="btn-primary">omkarkore110@gmail.com</a>
-          <button type="button" id="copy-email-btn" class="btn-secondary">Copy Email</button>
-          <a href="https://github.com/omkar4268" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-            github.com/omkar4268
-          </a>
+        <div class="contact-buttons">
+          <a href="mailto:omkarkore110@gmail.com" class="btn btn-solid">omkarkore110@gmail.com</a>
+          <button type="button" id="copy-email-btn" class="btn btn-outline">Copy email</button>
+          <a href="https://github.com/omkar4268" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub (omkar4268)</a>
         </div>
-        <p id="copy-status" class="copy-status" aria-live="polite"></p>
       </div>
+      <p id="copy-status" class="copy-feedback" aria-live="polite"></p>
     </section>
   </main>
 
   <footer class="site-footer container">
-    <p>&copy; 2026 Omkar Kore &middot; K.C. College of Engineering, Thane</p>
-    <p class="footer-note">Built cleanly with semantic HTML, responsive CSS tokens &amp; native Web APIs.</p>
+    <p>Omkar Kore, Mumbai Suburban</p>
+    <p><a href="https://github.com/omkar4268" target="_blank" rel="noopener noreferrer">github.com/omkar4268</a></p>
   </footer>
 
-  <!-- Native Modal Dialog for piyom Architecture -->
+  <!-- Architecture Dialog -->
   <dialog id="architecture-modal" closedby="any" aria-labelledby="arch-dialog-title">
-    <div class="dialog-inner">
-      <div class="dialog-header">
-        <h1 id="arch-dialog-title">piyom &amp; piyom-console Architecture</h1>
+    <div class="dialog-box">
+      <div class="dialog-head">
+        <h1 id="arch-dialog-title">How piyom and piyom-console work</h1>
         <form method="dialog">
-          <button type="submit" value="close" class="btn-ghost" aria-label="Close architecture details">
-            Close
-          </button>
+          <button type="submit" value="close" class="btn btn-outline">Close</button>
         </form>
       </div>
-
-      <p class="dialog-intro">
-        Both repositories remain private to protect implementation source; live phone-to-PC demonstrations are available anytime during an interview.
+      <p class="dialog-note">
+        Both repositories are kept private so source code and raw APKs stay offline. Happy to run a live phone-to-PC demo on an interview call.
       </p>
-
-      <div class="dialog-grid">
-        <section class="dialog-block">
-          <h2>1. Bluetooth HID Layer</h2>
+      <div class="dialog-cols">
+        <div>
+          <h2>Bluetooth HID report pipeline</h2>
           <ul>
-            <li><strong>piyom:</strong> Composite USB HID descriptor emitting 8-byte keyboard reports (modifier bitmask + 6-key rollover) and 4-byte relative mouse/wheel packets.</li>
-            <li><strong>piyom-console:</strong> Dual-stick gamepad descriptor with 16-bit signed axes, triggers, 8-way D-pad hat, and 5ms target best-effort QoS latency.</li>
-            <li>Single-slot latest-state coalescing avoids FIFO lag queues under wireless bursts.</li>
+            <li><strong>piyom:</strong> Composite USB HID 1.11 descriptor emitting 8-byte keyboard reports (modifier bitmask plus 6-key rollover) and 4-byte mouse and wheel packets.</li>
+            <li><strong>piyom-console:</strong> Dual-stick gamepad descriptor with 16-bit signed axes, LT/RT triggers, an 8-way D-pad hat switch, and 5ms target best-effort QoS.</li>
+            <li>Single-slot latest-state coalescing prevents input queues from backing up under wireless congestion.</li>
           </ul>
-        </section>
-
-        <section class="dialog-block">
-          <h2>2. Touch &amp; Layout Engine</h2>
+        </div>
+        <div>
+          <h2>Touch and layout customization</h2>
           <ul>
-            <li>Raw <code>MainActivity.dispatchTouchEvent</code> interception bypasses standard UI gesture slop delays.</li>
-            <li>1:1 WYSIWYG layout editor with 8-handle X/Y stretching, Box/Oval/Pill/Diamond geometry, and JSON vault slots.</li>
-            <li>Supports <strong>Slide</strong> charge-hold + 55ms flicker tap, exact shape intersection combos, and linked Trigger Combos.</li>
+            <li>Intercepts raw <code>MotionEvent</code> frames inside <code>MainActivity.<wbr>dispatch<wbr>TouchEvent</code> without waiting on Compose click-slop.</li>
+            <li>1:1 WYSIWYG editor with 8-handle X/Y stretching, Box, Oval, Pill, and Diamond hitboxes, and 5 JSON loadout slots.</li>
+            <li>Supports <strong>Slide</strong> anchor-hold with 55ms flicker taps (ignoring Hold toggles), shape-intersection combos, and Trigger Combo links.</li>
           </ul>
-        </section>
+        </div>
       </div>
     </div>
   </dialog>

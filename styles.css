@@ -964,64 +964,6 @@
     margin-block-start: 0.25rem;
   }
 
-  /* Other Public Repos */
-  .other-repos {
-    margin-block-start: 1rem;
-    padding-block-start: 1.5rem;
-    border-block-start: 1px solid var(--rule);
-  }
-
-  .other-repos h3 {
-    font-size: 1rem;
-    font-weight: 600;
-    color: var(--ink);
-    margin-block-end: 0.75rem;
-  }
-
-  .repo-table {
-    border-block-start: 1px solid var(--rule);
-  }
-
-  .repo-table li {
-    border-block-end: 1px solid var(--rule);
-  }
-
-  .repo-table a {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 0.35rem 1.25rem;
-    padding-block: 0.8rem;
-    padding-inline: 0.35rem;
-    margin-inline: -0.35rem;
-    border-radius: var(--radius-sm);
-    transition: background-color 0.15s ease, color 0.15s ease;
-  }
-
-  .repo-table a:hover {
-    background-color: var(--surface);
-  }
-
-  .repo-table a:hover .repo-name {
-    color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 0.22em;
-  }
-
-  .repo-name {
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
-    font-weight: 500;
-    overflow-wrap: break-word;
-    min-inline-size: 0;
-  }
-
-  .repo-note {
-    font-size: 0.9rem;
-    color: var(--muted);
-  }
-
   /* Engineering Notes (Native Accordion) */
   .accordion-list {
     border-block-start: 1px solid var(--rule);
